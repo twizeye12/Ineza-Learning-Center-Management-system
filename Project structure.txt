@@ -1,0 +1,26 @@
+Project Structure
+================
+
+lms__jerometwizeyimana/
+├── assets/
+│   ├── css/
+│   │   ├── main.css
+│   │   ├── login.css
+│   │   └── dashboard.css
+│   ├── js/
+│   │   ├── main.js
+│   │   └── dashboard.js
+│   └── images/
+│       └── logo.png, cours1.jpg, course2.jpg,  course3.jpg, course4.jpg
+├── config/
+│   └── db_config.php
+├── auth/
+│   ├── register.php
+│   ├── login.php
+│   └── logout.php
+├── partials/
+│   ├── header.php
+│   └── sidebar.php
+├── index.html 
+├── login.html
+├── dashboard.php
